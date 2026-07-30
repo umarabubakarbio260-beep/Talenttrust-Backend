@@ -1,7 +1,5 @@
 node_modules/
 dist/
-.env
-.env.local
 .env.*.local
 *.log
 .DS_Store
@@ -54,3 +52,7 @@ out2.txt
 err2.txt
 pr_body.txt
 results.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
